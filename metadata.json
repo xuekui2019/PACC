@@ -1,0 +1,8 @@
+{
+  "name": "Copy of PACC - Precise and Rapid Contact and Collaboration System",
+  "description": "A mobile-first professional collaboration tool designed for rapid personnel positioning and incident coordination, moving beyond traditional CRM functionalities.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
